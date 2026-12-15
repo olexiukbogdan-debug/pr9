@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сторінка про гру The Witcher 3: Wild Hunt — сюжет, персонажі, системні вимоги та трейлер.">
+  <meta name="theme-color" content="#0b0a09">
+  <title>The Witcher 3: Wild Hunt — сторінка про гру (ПР №9)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#about">⚔ The Witcher 3</a>
+      <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-wrap" id="menu" aria-label="Головне меню">
+        <ul class="nav">
+          <li><a href="#about">Про гру</a></li>
+          <li><a href="#plot">Сюжет</a></li>
+          <li><a href="#characters">Персонажі</a></li>
+          <li><a href="#requirements">Вимоги</a></li>
+          <li><a href="#trailer">Трейлер</a></li>
+          <li><a href="#reviews">Відгуки</a></li>
+        </ul>
+        <button class="btn" id="theme-toggle" type="button">☀ Світла тема</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1>The Witcher 3: Wild Hunt</h1>
+            <p>Епічна рольова гра з відкритим світом за мотивами книг Анджея Сапковського. Станьте відьмаком Геральтом і знайдіть Цирі, поки Дикий Гон не наздогнав її.</p>
+            <a class="btn" href="#trailer">Дивитися трейлер</a>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="img/hero-small.svg">
+            <img class="hero-art" src="img/hero-large.svg" srcset="img/hero-small.svg 600w, img/hero-large.svg 1200w" sizes="(max-width: 767px) 100vw, 520px" alt="Відьмак на тлі нічних гір" width="1200" height="600">
+          </picture>
+        </div>
+        <div class="stats"><div class="stat"><b>2015</b><span>Рік виходу</span></div><div class="stat"><b>CD Projekt RED</b><span>Розробник</span></div><div class="stat"><b>Action RPG</b><span>Жанр</span></div><div class="stat"><b>PC · PS · Xbox · Switch</b><span>Платформи</span></div></div>
+      </div>
+    </section>
+
+    <section id="plot">
+      <div class="container">
+        <h2>Сюжет</h2>
+        <div class="plot-grid">
+          <div class="plot-text">
+          <p>Геральт з Рівії — відьмак, що пережив війни та інтриги Півночі. Коли в його життя повертається Йеннифер, він дізнається, що Цирі знову в небезпеці: за нею полює Дикий Гон — примарна кавалькада, що несе смерть і руйнування.</p>
+          <p>Шлях веде крізь болота Веллену, вільне місто Новіград, суворі острови Скелліге та рідну фортецю відьмаків Каер Морхен. Кожне рішення гравця змінює долю людей, міст і фінал історії.</p>
+          <p>Гра відома не лише основною лінією, а й побічними завданнями: кожне з них — повноцінна історія з моральним вибором без «правильної» відповіді.</p>
+          </div>
+          <div>
+            <button class="btn" id="spoiler-btn" type="button">Показати спойлер про фінал</button>
+            <p class="spoiler" id="spoiler" hidden>Фінал залежить від ваших вчинків: Цирі може стати відьмачкою, імператрицею або загинути. Усе визначають рішення, які Геральт ухвалює протягом гри.</p>
+          </div>
+          <blockquote class="quote">«Світ не поділяється на добро і зло. Він поділяється на тих, хто робить вибір, і тих, хто його уникає».</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="characters">
+      <div class="container">
+        <h2>Головні персонажі</h2>
+        <div class="filters" id="filters"></div>
+        <div class="cards" id="characters-grid"></div>
+      </div>
+    </section>
+
+    <section id="requirements">
+      <div class="container">
+        <h2>Системні вимоги (ПК)</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Таблиця системних вимог">
+        <table>
+          <thead><tr><th>Компонент</th><th>Мінімальні</th><th>Рекомендовані</th></tr></thead>
+          <tbody>
+          <tr><td>Процесор</td><td>Intel Core i5-2500K 3.3 GHz / AMD Phenom II X4 940</td><td>Intel Core i7-3770 3.4 GHz / AMD FX-8350 4 GHz</td></tr>
+          <tr><td>Оперативна пам'ять</td><td>6 GB</td><td>8 GB</td></tr>
+          <tr><td>Відеокарта</td><td>NVIDIA GeForce GTX 660 / AMD Radeon HD 7870</td><td>NVIDIA GeForce GTX 770 / AMD Radeon R9 290</td></tr>
+          <tr><td>Операційна система</td><td>Windows 7 / 8 / 8.1 (64-bit)</td><td>Windows 7 / 8 / 8.1 (64-bit)</td></tr>
+          <tr><td>Вільне місце</td><td>35 GB</td><td>35 GB</td></tr>
+          <tr><td>DirectX</td><td>11</td><td>11</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="trailer">
+      <div class="container">
+        <h2>Трейлер</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/c0i88t0Kacs" title="The Witcher 3: Wild Hunt — Killing Monsters" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <h2>Відгуки гравців</h2>
+        <div class="like-row">
+          <button class="btn" id="like-btn" type="button">👍 Подобається</button>
+          <span>Лайків: <b id="like-count">0</b></span>
+        </div>
+        <form id="review-form" class="review-form">
+          <label for="author">Ім'я</label>
+          <input id="author" type="text" autocomplete="name" placeholder="Ваше ім'я" required>
+          <label for="email">E-mail (необов'язково)</label>
+          <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com">
+          <label for="text">Відгук</label>
+          <textarea id="text" rows="3" maxlength="200" placeholder="Що вам найбільше сподобалось?" required></textarea>
+          <div class="form-row"><span id="counter">0 / 200</span><button class="btn" type="submit">Надіслати</button></div>
+        </form>
+        <div id="reviews-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <button id="to-top" class="to-top" type="button" hidden>↑</button>
+
+  <footer class="site-footer">
+    <div class="container">Практична робота №9 · Олексюк Богдан · ТФК ЛНТУ · 2026</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
